@@ -1,0 +1,68 @@
+/* ===================================
+   buttons.css  
+  ==================================== */
+
+.buttons-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-100);
+
+  inline-size: min(100%, 21.52rem);
+  margin-block-end: var(--spacing-200);
+}
+
+@media (min-width: 37.5rem) {
+  .buttons-container {
+    flex-direction: row;
+    align-self: center;
+    inline-size: min(90%, 32rem);
+  }
+}
+
+/* === Buttons primary, secondary and hover/focus states === */
+.btn {
+  inline-size: 100%;
+
+  padding: 1em 1.2em;
+  font-size: 1rem;
+  font-weight: var(--font-semibold);
+  color: var(--clr-text-white);
+  letter-spacing: 2px;
+
+  border-radius: var(--radius-lg);
+  box-shadow: var(--btn-shadow);
+  transition: opacity 0.2s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(to right, hsl(171, 66%, 40%), hsl(171, 66%, 46%));
+}
+
+.btn-secondary {
+  background: linear-gradient(
+    to right,
+    hsl(233, 100%, 65%),
+    hsl(233, 100%, 71%)
+  );
+}
+
+.btn:hover,
+.btn:focus-visible {
+  opacity: 0.7;
+}
+
+.btn-primary:focus-visible {
+  outline: 2px solid var(--clr-green-500);
+  outline-offset: 2px;
+}
+
+.btn-secondary:focus-visible {
+  outline: 2px solid var(--clr-blue-100);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition-duration: none;
+  }
+}

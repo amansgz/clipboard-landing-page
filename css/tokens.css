@@ -1,0 +1,63 @@
+/* ===================================
+   tokens.css  
+  ==================================== */
+
+:root {
+  /* Colors */
+  --clr-green-500: hsl(171, 66%, 44%);
+  --clr-blue-100: hsl(233, 100%, 69%);
+  --clr-gray-700: hsl(210, 10%, 33%);
+  --clr-gray-500: hsl(201, 11%, 66%);
+  --clr-gray-400: hsl(201, 11%, 96%);
+  --clr-white: hsl(0, 0%, 100%);
+
+  /* Colors - semantic */
+  --clr-bg-body: var(--clr-white);
+  --clr-bg-footer: var(--clr-gray-400);
+  --clr-bg-attribution: var(--clr-white);
+
+  --clr-text-primary: var(--clr-gray-700);
+  --clr-text-secondary: var(--clr-gray-500);
+  --clr-text-white: var(--clr-white);
+  --clr-text-hover: var(--clr-green-500);
+
+  --clr-border-dark: var(--clr-gray-500);
+
+  /* Spacings */
+  --spacing-50: 0.5rem; /* 8px */
+  --spacing-75: 0.75rem; /* 12px */
+  --spacing-100: 1rem; /* 16px */
+  --spacing-150: 1.5rem; /* 24px */
+  --spacing-200: 2rem; /* 32px */
+  --spacing-250: 2.5rem; /* 40px */
+  --spacing-300: 3rem; /* 48px */
+  --spacing-350: 3.5rem; /* 48px */
+  --spacing-400: 4rem; /*  */
+  --spacing-450: 4.5rem; /*  */
+  --spacing-500: 5rem; /*  */
+  --spacing-600: 6rem; /* 96px */
+  --spacing-650: 6.5rem; /* 96px */
+
+  /* Fonts */
+  --font-body: "Bai Jamjuree", sans-serif;
+
+  --font-size-h1: clamp(2rem, 5vw, 2.8rem);
+  --font-size-h2: clamp(1.8rem, 4vw, 2.3rem);
+  --font-size-h3: clamp(1.5rem, 3vw, 1.6rem);
+  --font-size-text: clamp(1.1rem, 1.5vw, 1.45rem);
+
+  --fs-text-sm: clamp(1.1rem, 1.3vw, 1.3rem);
+  --fs-text-md: clamp(1.1rem, 1.4vw, 1.4rem);
+  --fs-text-lg: clamp(1.1rem, 1.5vw, 1.5rem);
+
+  --font-regular: 400;
+  --font-semibold: 600;
+
+  /* Border Radius */
+  --radius-lg: 1.5rem; /* 24px */
+
+  /* Box shadows */
+
+  --btn-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.1), inset 0 -3px 0 rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,31 @@
+/* ===================================
+   navigation.css 
+  ==================================== */
+
+.menu__item {
+  margin-block-end: var(--spacing-200); /* for menu column*/
+}
+
+.menu__link {
+  color: var(--clr-text-primary);
+  transition: color 0.2s ease;
+}
+
+.menu__link:hover,
+.menu__link:focus-visible {
+  color: var(--clr-text-hover);
+}
+
+@media (min-width: 48rem) {
+  .menu {
+    display: block;
+    column-count: 3;
+    column-gap: var(--spacing-200);
+    text-align: left;
+    margin-block-start: 0;
+  }
+
+  .menu__item {
+    margin-block-end: var(--spacing-150); /* for menu column*/
+  }
+}

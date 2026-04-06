@@ -1,0 +1,25 @@
+/* ===================================
+   footer.css  
+  ==================================== */
+
+@import "./navigation.css";
+@import "./social-links.css";
+
+.attribution {
+  font-size: 0.9rem;
+  color: var(--clr-text-primary);
+  background-color: var(--clr-bg-attribution);
+  inline-size: 100%;
+}
+
+/* Hover state */
+.attribution__link:hover {
+  text-decoration: underline;
+}
+
+/* Focus state */
+.attribution__link:focus-visible {
+  outline: 2px solid var(--clr-border-dark);
+  outline-offset: 2px;
+  border-radius: 2px;
+}

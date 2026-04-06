@@ -1,0 +1,110 @@
+/*  ================================
+    utilities.css - Helper classes
+    ================================ */
+
+/* === Typography === */
+.text-center {
+  text-align: center;
+}
+
+.text-sm {
+  font-size: var(--fs-text-sm);
+}
+
+.text-lg {
+  font-size: var(--fs-text-lg);
+}
+
+.text-box {
+  inline-size: min(100%, 345px);
+}
+
+@media (min-width: 600px) {
+  .text-box {
+    inline-size: min(95%, 47.85rem);
+  }
+}
+
+/* === Spacings === */
+.pb-100 {
+  padding-block: var(--spacing-100);
+}
+
+.pb-200 {
+  padding-block: var(--spacing-200);
+}
+
+.pb-300 {
+  padding-block: var(--spacing-300);
+}
+
+.pb-400 {
+  padding-block: var(--spacing-400);
+}
+
+.pb-600 {
+  padding-block: var(--spacing-600);
+}
+
+.pb-650 {
+  padding-block: var(--spacing-650);
+}
+
+/* === Layout === */
+.col {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-wrap-center {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.gap-sm {
+  gap: var(--spacing-100);
+}
+
+.gap-md {
+  gap: var(--spacing-200);
+}
+
+.gap-lg {
+  gap: var(--spacing-400);
+}
+
+.gap-xl {
+  gap: var(--spacing-500);
+}
+
+@media (min-width: 48rem) {
+  .md-text-left {
+    text-align: left;
+  }
+
+  .md-row {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .md-flex-wrap {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .md-justify-between {
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 75rem) {
+  .lg-justify-between {
+    justify-content: space-between;
+  }
+}

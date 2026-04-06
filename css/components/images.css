@@ -1,0 +1,39 @@
+/* ===================================
+   images.css 
+  ==================================== */
+
+/* === FEATURES IMAGE MQ (1120px, 1376px) === */
+@media (min-width: 70rem) {
+  .features__img {
+    transform: translateX(-20%);
+    inline-size: 90%;
+  }
+}
+
+@media (min-width: 86rem) {
+  .features__img {
+    transform: translateX(-25%);
+  }
+}
+
+/* === Access === */
+.access__img {
+  margin-block-start: var(--spacing-200);
+}
+
+/* === Workflow === */
+.workflow__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+
+  margin-block-end: var(--spacing-200);
+}
+
+/* === Footer === */
+.footer__logo {
+  inline-size: 4rem;
+}

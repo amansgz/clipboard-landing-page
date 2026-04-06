@@ -1,0 +1,36 @@
+/* ===================================
+   social-links.css 
+  ==================================== */
+
+.social-list {
+  display: flex;
+  gap: var(--spacing-250);
+  margin-block-start: var(--spacing-300);
+}
+
+.social__icon {
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+
+  color: var(--clr-text-primary);
+  transition: color 0.2s ease;
+}
+
+.social__link:hover .social__icon,
+.social__link:focus-visible .social__icon {
+  color: var(--clr-text-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social__link,
+  .social__icon {
+    transition-duration: 0.01ms;
+  }
+}
+
+@media (min-width: 48rem) {
+  .social-list {
+    gap: var(--spacing-150);
+    margin-block-start: 0;
+  }
+}

@@ -1,0 +1,58 @@
+/* ===================================
+   layout.css 
+  ==================================== */
+
+/* === Hero === */
+.hero {
+  background-image: url("../../assets/images/bg-header-mobile.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: top -5vh center;
+}
+
+/* === Hero MQ === */
+@media (min-width: 48rem) {
+  .hero {
+    background-image: url("../../assets/images/bg-header-desktop.png");
+  }
+}
+
+/* === Features MQ === */
+@media (min-width: 70rem) {
+  .feature-box {
+    inline-size: 90%;
+  }
+}
+
+/* === Workflow === */
+.workflow__tools {
+  gap: var(--spacing-400);
+}
+
+/* === Workflow MQ === */
+@media (min-width: 48rem) {
+  .workflow__tools {
+    gap: var(--spacing-100);
+  }
+
+  .workflow-box {
+    inline-size: 33%;
+  }
+}
+
+/* === Clients === */
+.clients {
+  padding-block-start: var(--spacing-600);
+  padding-block-end: var(--spacing-400);
+}
+
+/* === Footer === */
+.footer {
+  background-color: var(--clr-bg-footer);
+}
+
+@media (min-width: 48rem) {
+  .footer__nav {
+    inline-size: 80%;
+  }
+}
